@@ -1,0 +1,46 @@
+{
+  "invoice_id": {
+    "value": "DS-0142",
+    "evidence": "Invoice ID: DS-0142"
+  },
+  "vendor": {
+    "value": "Northstar Paperworks",
+    "evidence": "Vendor: Northstar Paperworks"
+  },
+  "invoice_date": {
+    "value": "2026-10-07",
+    "evidence": "Invoice date: 2026-10-07"
+  },
+  "currency": {
+    "value": "USD",
+    "evidence": "Currency: USD"
+  },
+  "subtotal_cents": {
+    "value": 5000,
+    "evidence": "Subtotal: 50.00"
+  },
+  "tax_cents": {
+    "value": 400,
+    "evidence": "Tax: 4.00"
+  },
+  "total_cents": {
+    "value": 5400,
+    "evidence": "Total: 54.00"
+  },
+  "items": [
+    {
+      "description": "Grid Notebooks",
+      "quantity": 4,
+      "unit_cents": 625,
+      "extended_cents": 2500,
+      "evidence": "Grid Notebooks | Qty: 4 | Unit: 6.25 | Amount: 25.00"
+    },
+    {
+      "description": "Ink Cartridges",
+      "quantity": 2,
+      "unit_cents": 1250,
+      "extended_cents": 2500,
+      "evidence": "Ink Cartridges | Qty: 2 | Unit: 12.50 | Amount: 25.00"
+    }
+  ]
+}

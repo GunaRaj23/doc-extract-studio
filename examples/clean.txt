@@ -1,0 +1,11 @@
+Invoice ID: DS-0142
+Vendor: Northstar Paperworks
+Invoice date: 2026-10-07
+Currency: USD
+
+Grid Notebooks | Qty: 4 | Unit: 6.25 | Amount: 25.00
+Ink Cartridges | Qty: 2 | Unit: 12.50 | Amount: 25.00
+
+Subtotal: 50.00
+Tax: 4.00
+Total: 54.00
